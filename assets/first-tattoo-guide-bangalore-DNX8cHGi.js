@@ -103,7 +103,7 @@ var e={number:3,slug:`first-tattoo-guide-bangalore`,title:`First Tattoo Guide: G
 </ol>
 <p>The artist will then sketch a custom design, size it to your body and show it to you before the stencil goes on. You can ask for changes at this stage — that's what it's for.</p>
 `},{id:`preparing-for-the-day`,title:`Preparing for the day`,html:`<h2 id="preparing-for-the-day">Preparing for the day<a href="#preparing-for-the-day" class="heading-anchor" aria-label="Link to section: Preparing for the day"><span aria-hidden="true">#</span></a></h2>
-<p>What you do the day before matters. Our full tattoo appointment prep checklist covers it in detail, but here are the basics:</p>
+<p>What you do the day before matters. Our full <a href="/blog/tattoo-appointment-prep">tattoo appointment prep checklist</a> covers it in detail, but here are the basics:</p>
 <ul>
 <li><strong>Sleep well</strong> the night before.</li>
 <li><strong>Eat a proper meal</strong> one to two hours before your session.</li>

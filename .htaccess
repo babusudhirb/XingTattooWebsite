@@ -107,6 +107,8 @@ ErrorDocument 404 /404.html
   RewriteCond %{REQUEST_URI} [A-Z]
   RewriteRule ^blog/tattoo-aftercare-guide(\.html|/)?$ https://www.xingtattoo.in/blog/tattoo-aftercare-guide [NC,R=301,L,NE]
   RewriteCond %{REQUEST_URI} [A-Z]
+  RewriteRule ^blog/tattoo-appointment-prep(\.html|/)?$ https://www.xingtattoo.in/blog/tattoo-appointment-prep [NC,R=301,L,NE]
+  RewriteCond %{REQUEST_URI} [A-Z]
   RewriteRule ^blog/tattoo-artists-east-bangalore-it-professionals(\.html|/)?$ https://www.xingtattoo.in/blog/tattoo-artists-east-bangalore-it-professionals [NC,R=301,L,NE]
   RewriteCond %{REQUEST_URI} [A-Z]
   RewriteRule ^blog/tattoo-consultation-what-happens(\.html|/)?$ https://www.xingtattoo.in/blog/tattoo-consultation-what-happens [NC,R=301,L,NE]

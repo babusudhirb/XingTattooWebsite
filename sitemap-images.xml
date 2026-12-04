@@ -73,13 +73,13 @@
       <image:loc>https://www.xingtattoo.in/images/gallery/tattoo-brookefield-portfolio-1-003.webp</image:loc>
     </image:image>
     <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-appointment-prep-card.webp</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-ideas-for-men-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-ideas-for-women-card.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/chest-back-tattoo-ideas-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-studio-aecs-layout-brookefield-card.webp</image:loc>
@@ -779,52 +779,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.xingtattoo.in/offer</loc>
-    <lastmod>2026-10-29</lastmod>
-    <image:image>
-      <image:loc>https://www.xingtattoo.in/assets/offer-hero-samurai-CMYL77NF.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.xingtattoo.in/assets/minimalist-tattoo-brookefield-7-CCtIpLcS.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.xingtattoo.in/assets/geometric-tattoo-card-BGarTv1n.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.xingtattoo.in/assets/realism-tattoo-brookefield-2-DLBIWj4y.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.xingtattoo.in/assets/traditional-tattoo-card-DkICzrue.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.xingtattoo.in/assets/realism-tattoo-card-C7feSZ-5.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.xingtattoo.in/assets/portrait-tattoo-brookefield-1-BEll-W5i.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.xingtattoo.in/assets/minimalist-tattoo-card-YZKMMlp8.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.xingtattoo.in/assets/geometric-tattoo-brookefield-1-BVch5RRN.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.xingtattoo.in/assets/black-grey-tattoo-card-Ci0tQ4la.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.xingtattoo.in/assets/portrait-tattoo-card-BBwm-2ZR.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.xingtattoo.in/assets/minimalist-tattoo-brookefield-3-GcIxd6nb.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.xingtattoo.in/assets/realism-tattoo-brookefield-3-CrQCM5Cp.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.xingtattoo.in/assets/peace-tattoo-artist-xing-brookefield-DuHO6ubA.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.xingtattoo.in/privacy-policy</loc>
     <lastmod>2026-10-29</lastmod>
     <image:image>
@@ -870,7 +824,7 @@
   </url>
   <url>
     <loc>https://www.xingtattoo.in/blog</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <image:image>
       <image:loc>https://www.xingtattoo.in/assets/realism-tattoo-thumb-Buo8oTLn.webp</image:loc>
     </image:image>
@@ -983,6 +937,9 @@
       <image:loc>https://www.xingtattoo.in/images/blog/signature-cover-up.webp</image:loc>
     </image:image>
     <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-appointment-prep-card.webp</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-ideas-for-men-card.webp</image:loc>
     </image:image>
     <image:image>
@@ -1012,7 +969,7 @@
   </url>
   <url>
     <loc>https://www.xingtattoo.in/blog/category/tattoo-guides</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <image:image>
       <image:loc>https://www.xingtattoo.in/assets/realism-tattoo-thumb-Buo8oTLn.webp</image:loc>
     </image:image>
@@ -1030,6 +987,9 @@
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/assets/minimalist-tattoo-thumb-DX6lmtBr.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-appointment-prep-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/small-fine-line-tattoo-cost-bangalore-card.webp</image:loc>
@@ -1309,6 +1269,52 @@
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/best-tattoo-studio-brookefield-card.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.xingtattoo.in/blog/tattoo-appointment-prep</loc>
+    <lastmod>2026-12-03</lastmod>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/assets/realism-tattoo-thumb-Buo8oTLn.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/assets/portrait-tattoo-thumb-BVoJLUkU.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/assets/black-grey-tattoo-thumb-CL3QwJCV.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/assets/geometric-tattoo-thumb-CCX4SYK_.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/assets/traditional-tattoo-thumb-BxOKYn9g.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/assets/minimalist-tattoo-thumb-DX6lmtBr.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-appointment-prep-hero.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-consultation-what-happens-card.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-cost-in-bangalore-card.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/first-tattoo-guide-bangalore-card.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/signature-realism.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/signature-portrait.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/signature-fine-line.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/signature-black-grey.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -1746,10 +1752,10 @@
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-cover-up-guide-card.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-ideas-for-men-card.webp</image:loc>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-appointment-prep-card.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-ideas-for-women-card.webp</image:loc>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-ideas-for-men-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/signature-realism.webp</image:loc>
@@ -1795,10 +1801,10 @@
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-consultation-what-happens-card.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/small-fine-line-tattoo-cost-bangalore-card.webp</image:loc>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-appointment-prep-card.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-cost-in-bangalore-card.webp</image:loc>
+      <image:loc>https://www.xingtattoo.in/images/blog/small-fine-line-tattoo-cost-bangalore-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/signature-realism.webp</image:loc>
@@ -2294,10 +2300,10 @@
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-cost-in-bangalore-card.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-consultation-what-happens-card.webp</image:loc>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-appointment-prep-card.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/approve-tattoo-sketch-stencil-card.webp</image:loc>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-consultation-what-happens-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/signature-fine-line.webp</image:loc>
@@ -2395,7 +2401,7 @@
       <image:loc>https://www.xingtattoo.in/images/blog/first-tattoo-guide-bangalore-card.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/approve-tattoo-sketch-stencil-card.webp</image:loc>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-appointment-prep-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/signature-realism.webp</image:loc>
@@ -2946,7 +2952,7 @@
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-cost-in-bangalore-card.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/small-fine-line-tattoo-cost-bangalore-card.webp</image:loc>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-appointment-prep-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/signature-fine-line.webp</image:loc>
@@ -3601,7 +3607,7 @@
       <image:loc>https://www.xingtattoo.in/images/blog/first-tattoo-guide-bangalore-card.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/small-fine-line-tattoo-cost-bangalore-card.webp</image:loc>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-appointment-prep-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/signature-realism.webp</image:loc>
@@ -3644,10 +3650,10 @@
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-touch-up-rework-card.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-ideas-for-men-card.webp</image:loc>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-appointment-prep-card.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-ideas-for-women-card.webp</image:loc>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-ideas-for-men-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/signature-realism.webp</image:loc>
@@ -3739,13 +3745,13 @@
       <image:loc>https://www.xingtattoo.in/images/blog/tattoos-on-indian-skin-1.webp</image:loc>
     </image:image>
     <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-appointment-prep-card.webp</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/small-fine-line-tattoo-cost-bangalore-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-consultation-what-happens-card.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/approve-tattoo-sketch-stencil-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/signature-black-grey.webp</image:loc>
