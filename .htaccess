@@ -111,6 +111,8 @@ ErrorDocument 404 /404.html
   RewriteCond %{REQUEST_URI} [A-Z]
   RewriteRule ^blog/tattoo-artists-east-bangalore-it-professionals(\.html|/)?$ https://www.xingtattoo.in/blog/tattoo-artists-east-bangalore-it-professionals [NC,R=301,L,NE]
   RewriteCond %{REQUEST_URI} [A-Z]
+  RewriteRule ^blog/tattoo-bangalore-weather(\.html|/)?$ https://www.xingtattoo.in/blog/tattoo-bangalore-weather [NC,R=301,L,NE]
+  RewriteCond %{REQUEST_URI} [A-Z]
   RewriteRule ^blog/tattoo-consultation-what-happens(\.html|/)?$ https://www.xingtattoo.in/blog/tattoo-consultation-what-happens [NC,R=301,L,NE]
   RewriteCond %{REQUEST_URI} [A-Z]
   RewriteRule ^blog/tattoo-cost-in-bangalore(\.html|/)?$ https://www.xingtattoo.in/blog/tattoo-cost-in-bangalore [NC,R=301,L,NE]

@@ -1,1 +1,0 @@
-import{ft as e}from"./index-B7bU_ybv.js";var t=e;export{t as component};

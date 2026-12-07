@@ -168,7 +168,7 @@ var e={number:5,slug:`tattoo-aftercare-guide`,title:`Tattoo Aftercare: Day-by-Da
 <li>Dust and traffic pollution are common on commutes — keep the tattoo covered with clean, loose clothing when you're out.</li>
 <li>Clean the tattoo when you get home.</li>
 </ul>
-<p>Our guide to getting a tattoo in Bengaluru's weather has more seasonal advice.</p>
+<p>Our guide to <a href="/blog/tattoo-bangalore-weather">getting a tattoo in Bengaluru's weather</a> has more seasonal advice.</p>
 `},{id:`when-to-call-the-studio--or-a-doctor`,title:`When to call the studio — or a doctor`,html:`<h2 id="when-to-call-the-studio--or-a-doctor">When to call the studio — or a doctor<a href="#when-to-call-the-studio--or-a-doctor" class="heading-anchor" aria-label="Link to section: When to call the studio — or a doctor"><span aria-hidden="true">#</span></a></h2>
 <p>Most tattoos heal without problems. But you should know the warning signs.</p>
 <p><strong>Message your studio if:</strong></p>
