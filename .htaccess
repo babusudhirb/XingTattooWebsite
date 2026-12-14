@@ -65,6 +65,8 @@ ErrorDocument 404 /404.html
   RewriteCond %{REQUEST_URI} [A-Z]
   RewriteRule ^blog/indian-traditional-tattoos(\.html|/)?$ https://www.xingtattoo.in/blog/indian-traditional-tattoos [NC,R=301,L,NE]
   RewriteCond %{REQUEST_URI} [A-Z]
+  RewriteRule ^blog/infected-tattoo-signs(\.html|/)?$ https://www.xingtattoo.in/blog/infected-tattoo-signs [NC,R=301,L,NE]
+  RewriteCond %{REQUEST_URI} [A-Z]
   RewriteRule ^blog/japanese-irezumi-vs-realism-sleeve(\.html|/)?$ https://www.xingtattoo.in/blog/japanese-irezumi-vs-realism-sleeve [NC,R=301,L,NE]
   RewriteCond %{REQUEST_URI} [A-Z]
   RewriteRule ^blog/lord-shiva-tattoo-designs(\.html|/)?$ https://www.xingtattoo.in/blog/lord-shiva-tattoo-designs [NC,R=301,L,NE]

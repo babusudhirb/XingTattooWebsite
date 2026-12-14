@@ -73,13 +73,13 @@
       <image:loc>https://www.xingtattoo.in/images/gallery/tattoo-brookefield-portfolio-1-003.webp</image:loc>
     </image:image>
     <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/infected-tattoo-signs-card.webp</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-healing-stages-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-bangalore-weather-card.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-appointment-prep-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-studio-aecs-layout-brookefield-card.webp</image:loc>
@@ -824,7 +824,7 @@
   </url>
   <url>
     <loc>https://www.xingtattoo.in/blog</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <image:image>
       <image:loc>https://www.xingtattoo.in/assets/realism-tattoo-thumb-Buo8oTLn.webp</image:loc>
     </image:image>
@@ -937,6 +937,9 @@
       <image:loc>https://www.xingtattoo.in/images/blog/signature-cover-up.webp</image:loc>
     </image:image>
     <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/infected-tattoo-signs-card.webp</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-healing-stages-card.webp</image:loc>
     </image:image>
     <image:image>
@@ -968,9 +971,6 @@
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/name-lettering-tattoos-card.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-touch-up-rework-card.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -1018,7 +1018,7 @@
   </url>
   <url>
     <loc>https://www.xingtattoo.in/blog/category/aftercare-safety</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <image:image>
       <image:loc>https://www.xingtattoo.in/assets/realism-tattoo-thumb-Buo8oTLn.webp</image:loc>
     </image:image>
@@ -1036,6 +1036,9 @@
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/assets/minimalist-tattoo-thumb-DX6lmtBr.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/infected-tattoo-signs-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-healing-stages-card.webp</image:loc>
@@ -1284,6 +1287,52 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.xingtattoo.in/blog/infected-tattoo-signs</loc>
+    <lastmod>2026-12-14</lastmod>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/assets/realism-tattoo-thumb-Buo8oTLn.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/assets/portrait-tattoo-thumb-BVoJLUkU.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/assets/black-grey-tattoo-thumb-CL3QwJCV.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/assets/geometric-tattoo-thumb-CCX4SYK_.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/assets/traditional-tattoo-thumb-BxOKYn9g.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/assets/minimalist-tattoo-thumb-DX6lmtBr.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/infected-tattoo-signs-hero.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-healing-stages-card.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/workout-after-tattoo-card.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/post-tattoo-adrenaline-crash-card.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/signature-realism.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/signature-portrait.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/signature-fine-line.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/signature-black-grey.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.xingtattoo.in/blog/tattoo-healing-stages</loc>
     <lastmod>2026-12-10</lastmod>
     <image:image>
@@ -1308,13 +1357,13 @@
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-healing-stages-hero.webp</image:loc>
     </image:image>
     <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/infected-tattoo-signs-card.webp</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/workout-after-tattoo-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/post-tattoo-adrenaline-crash-card.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-aftercare-guide-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/signature-realism.webp</image:loc>
@@ -1856,10 +1905,10 @@
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-cover-up-guide-card.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-healing-stages-card.webp</image:loc>
+      <image:loc>https://www.xingtattoo.in/images/blog/infected-tattoo-signs-card.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-bangalore-weather-card.webp</image:loc>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-healing-stages-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/signature-realism.webp</image:loc>
@@ -2202,13 +2251,13 @@
       <image:loc>https://www.xingtattoo.in/images/blog/post-tattoo-adrenaline-crash-1.webp</image:loc>
     </image:image>
     <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/infected-tattoo-signs-card.webp</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-healing-stages-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/workout-after-tattoo-card.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-aftercare-guide-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/signature-fine-line.webp</image:loc>
@@ -2251,10 +2300,10 @@
       <image:loc>https://www.xingtattoo.in/images/blog/hygienic-tattoo-studio-checklist-card.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/vegan-vs-traditional-tattoo-inks-card.webp</image:loc>
+      <image:loc>https://www.xingtattoo.in/images/blog/infected-tattoo-signs-card.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-healing-stages-card.webp</image:loc>
+      <image:loc>https://www.xingtattoo.in/images/blog/vegan-vs-traditional-tattoo-inks-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/signature-realism.webp</image:loc>
@@ -2753,13 +2802,13 @@
       <image:loc>https://www.xingtattoo.in/images/blog/vegan-vs-traditional-tattoo-inks-1.webp</image:loc>
     </image:image>
     <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/infected-tattoo-signs-card.webp</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/safe-tattoo-needle-cartridges-sterilisation-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/hygienic-tattoo-studio-checklist-card.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-healing-stages-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/signature-realism.webp</image:loc>
@@ -2851,13 +2900,13 @@
       <image:loc>https://www.xingtattoo.in/images/blog/workout-after-tattoo-1.webp</image:loc>
     </image:image>
     <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/infected-tattoo-signs-card.webp</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-healing-stages-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/post-tattoo-adrenaline-crash-card.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-aftercare-guide-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/signature-realism.webp</image:loc>
@@ -3151,10 +3200,10 @@
       <image:loc>https://www.xingtattoo.in/images/blog/safe-tattoo-needle-cartridges-sterilisation-card.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/vegan-vs-traditional-tattoo-inks-card.webp</image:loc>
+      <image:loc>https://www.xingtattoo.in/images/blog/infected-tattoo-signs-card.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-healing-stages-card.webp</image:loc>
+      <image:loc>https://www.xingtattoo.in/images/blog/vegan-vs-traditional-tattoo-inks-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/signature-realism.webp</image:loc>
@@ -3656,13 +3705,13 @@
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-aftercare-guide-1.webp</image:loc>
     </image:image>
     <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/infected-tattoo-signs-card.webp</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-healing-stages-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/workout-after-tattoo-card.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/post-tattoo-adrenaline-crash-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/signature-realism.webp</image:loc>
@@ -3754,10 +3803,10 @@
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-touch-up-rework-card.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-healing-stages-card.webp</image:loc>
+      <image:loc>https://www.xingtattoo.in/images/blog/infected-tattoo-signs-card.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-bangalore-weather-card.webp</image:loc>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-healing-stages-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/signature-realism.webp</image:loc>
