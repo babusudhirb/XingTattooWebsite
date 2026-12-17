@@ -129,7 +129,7 @@ var e={number:31,slug:`tattoo-bangalore-weather`,title:`Tattoo in Monsoon or Sum
 </ul>
 <p>See a doctor promptly if you notice any of these. Our guide to <a href="/blog/tattoo-healing-stages">tattoo healing stages</a> explains what's normal, and our <a href="/blog/tattoo-aftercare-guide">tattoo aftercare guide</a> covers the full routine.</p>
 `},{id:`healing-and-the-gym-in-hot-weather`,title:`Healing and the gym in hot weather`,html:`<h2 id="healing-and-the-gym-in-hot-weather">Healing and the gym in hot weather<a href="#healing-and-the-gym-in-hot-weather" class="heading-anchor" aria-label="Link to section: Healing and the gym in hot weather"><span aria-hidden="true">#</span></a></h2>
-<p>Sweat and friction from gym equipment are tough on fresh tattoos, especially in summer. Our guide to gym, swimming and sun after a tattoo explains how long to wait before returning to workouts.</p>
+<p>Sweat and friction from gym equipment are tough on fresh tattoos, especially in summer. Our guide to <a href="/blog/gym-swimming-sun-after-tattoo">gym, swimming and sun after a tattoo</a> explains how long to wait before returning to workouts.</p>
 `},{id:`tattoo-placement-and-the-seasons`,title:`Tattoo placement and the seasons`,html:`<h2 id="tattoo-placement-and-the-seasons">Tattoo placement and the seasons<a href="#tattoo-placement-and-the-seasons" class="heading-anchor" aria-label="Link to section: Tattoo placement and the seasons"><span aria-hidden="true">#</span></a></h2>
 <p>Some placements are more affected by weather than others.</p>
 <ul>
