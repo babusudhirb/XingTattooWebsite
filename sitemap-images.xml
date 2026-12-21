@@ -73,13 +73,13 @@
       <image:loc>https://www.xingtattoo.in/images/gallery/tattoo-brookefield-portfolio-1-003.webp</image:loc>
     </image:image>
     <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoos-at-work-india-card.webp</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/gym-swimming-sun-after-tattoo-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/infected-tattoo-signs-card.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-healing-stages-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-studio-aecs-layout-brookefield-card.webp</image:loc>
@@ -824,7 +824,7 @@
   </url>
   <url>
     <loc>https://www.xingtattoo.in/blog</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image>
       <image:loc>https://www.xingtattoo.in/assets/realism-tattoo-thumb-Buo8oTLn.webp</image:loc>
     </image:image>
@@ -937,6 +937,9 @@
       <image:loc>https://www.xingtattoo.in/images/blog/signature-cover-up.webp</image:loc>
     </image:image>
     <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoos-at-work-india-card.webp</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/gym-swimming-sun-after-tattoo-card.webp</image:loc>
     </image:image>
     <image:image>
@@ -968,9 +971,6 @@
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-placement-guide-card.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/couple-tattoo-ideas-card.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -1251,7 +1251,7 @@
   </url>
   <url>
     <loc>https://www.xingtattoo.in/blog/category/local-bangalore</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image>
       <image:loc>https://www.xingtattoo.in/assets/realism-tattoo-thumb-Buo8oTLn.webp</image:loc>
     </image:image>
@@ -1271,6 +1271,9 @@
       <image:loc>https://www.xingtattoo.in/assets/minimalist-tattoo-thumb-DX6lmtBr.webp</image:loc>
     </image:image>
     <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoos-at-work-india-card.webp</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-bangalore-weather-card.webp</image:loc>
     </image:image>
     <image:image>
@@ -1287,6 +1290,52 @@
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/best-tattoo-studio-brookefield-card.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.xingtattoo.in/blog/tattoos-at-work-india</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/assets/realism-tattoo-thumb-Buo8oTLn.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/assets/portrait-tattoo-thumb-BVoJLUkU.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/assets/black-grey-tattoo-thumb-CL3QwJCV.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/assets/geometric-tattoo-thumb-CCX4SYK_.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/assets/traditional-tattoo-thumb-BxOKYn9g.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/assets/minimalist-tattoo-thumb-DX6lmtBr.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoos-at-work-india-hero.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-bangalore-weather-card.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-artists-east-bangalore-it-professionals-card.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-studio-aecs-layout-brookefield-card.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/signature-realism.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/signature-portrait.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/signature-fine-line.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/signature-black-grey.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -1452,13 +1501,13 @@
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-bangalore-weather-hero.webp</image:loc>
     </image:image>
     <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoos-at-work-india-card.webp</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-studio-aecs-layout-brookefield-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-studio-near-kundalahalli-gate-card.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-artists-east-bangalore-it-professionals-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/signature-realism.webp</image:loc>
@@ -1954,10 +2003,10 @@
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-cover-up-guide-card.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/gym-swimming-sun-after-tattoo-card.webp</image:loc>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoos-at-work-india-card.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/infected-tattoo-signs-card.webp</image:loc>
+      <image:loc>https://www.xingtattoo.in/images/blog/gym-swimming-sun-after-tattoo-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/signature-realism.webp</image:loc>
@@ -2548,13 +2597,13 @@
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-artists-east-bangalore-it-professionals-1.webp</image:loc>
     </image:image>
     <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoos-at-work-india-card.webp</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-studio-aecs-layout-brookefield-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-studio-near-kundalahalli-gate-card.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-studio-near-itpl-main-road-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/signature-realism.webp</image:loc>
@@ -2655,7 +2704,7 @@
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-artists-east-bangalore-it-professionals-card.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-bangalore-weather-card.webp</image:loc>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoos-at-work-india-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/signature-realism.webp</image:loc>
@@ -2704,7 +2753,7 @@
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-artists-east-bangalore-it-professionals-card.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-bangalore-weather-card.webp</image:loc>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoos-at-work-india-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/signature-geometric.webp</image:loc>
@@ -2998,13 +3047,13 @@
       <image:loc>https://www.xingtattoo.in/images/blog/best-tattoo-studio-brookefield-1.webp</image:loc>
     </image:image>
     <image:image>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoos-at-work-india-card.webp</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-bangalore-weather-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-studio-aecs-layout-brookefield-card.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/tattoo-studio-near-kundalahalli-gate-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/signature-realism.webp</image:loc>
@@ -3852,10 +3901,10 @@
       <image:loc>https://www.xingtattoo.in/images/blog/tattoo-touch-up-rework-card.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/gym-swimming-sun-after-tattoo-card.webp</image:loc>
+      <image:loc>https://www.xingtattoo.in/images/blog/tattoos-at-work-india-card.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.xingtattoo.in/images/blog/infected-tattoo-signs-card.webp</image:loc>
+      <image:loc>https://www.xingtattoo.in/images/blog/gym-swimming-sun-after-tattoo-card.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.xingtattoo.in/images/blog/signature-realism.webp</image:loc>

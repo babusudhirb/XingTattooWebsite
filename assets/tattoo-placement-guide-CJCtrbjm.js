@@ -19,7 +19,7 @@ var e={number:24,slug:`tattoo-placement-guide`,title:`Tattoo Placement Guide: Be
 <li>Thigh and hip.</li>
 <li>Behind the shoulder blade.</li>
 </ul>
-<p>Think about your work, family, cultural events and how you dress day to day. A placement you can show or hide easily gives you the most freedom. Our guide to visible tattoos at work in India goes deeper into workplace questions.</p>
+<p>Think about your work, family, cultural events and how you dress day to day. A placement you can show or hide easily gives you the most freedom. Our guide to <a href="/blog/tattoos-at-work-india">visible tattoos at work in India</a> goes deeper into workplace questions.</p>
 `},{id:`pain-by-area`,title:`Pain by area`,html:`<h2 id="pain-by-area">Pain by area<a href="#pain-by-area" class="heading-anchor" aria-label="Link to section: Pain by area"><span aria-hidden="true">#</span></a></h2>
 <p>Pain varies by placement. In general:</p>
 <ul>
