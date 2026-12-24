@@ -31,6 +31,8 @@ ErrorDocument 404 /404.html
   RewriteCond %{REQUEST_URI} [A-Z]
   RewriteRule ^blog/black-grey-vs-colour-tattoos(\.html|/)?$ https://www.xingtattoo.in/blog/black-grey-vs-colour-tattoos [NC,R=301,L,NE]
   RewriteCond %{REQUEST_URI} [A-Z]
+  RewriteRule ^blog/blood-donation-after-tattoo-india(\.html|/)?$ https://www.xingtattoo.in/blog/blood-donation-after-tattoo-india [NC,R=301,L,NE]
+  RewriteCond %{REQUEST_URI} [A-Z]
   RewriteRule ^blog/category/aftercare-safety(\.html|/)?$ https://www.xingtattoo.in/blog/category/aftercare-safety [NC,R=301,L,NE]
   RewriteCond %{REQUEST_URI} [A-Z]
   RewriteRule ^blog/category/cover-ups-touch-ups(\.html|/)?$ https://www.xingtattoo.in/blog/category/cover-ups-touch-ups [NC,R=301,L,NE]
