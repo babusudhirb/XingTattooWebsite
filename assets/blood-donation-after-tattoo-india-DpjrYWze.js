@@ -70,7 +70,7 @@ var e={number:36,slug:`blood-donation-after-tattoo-india`,title:`Can You Donate 
 <p><strong>"Small tattoos don't count."</strong> The rule is generally based on the procedure, not the size.</p>
 <p><strong>"If the studio was clean, the wait doesn't apply."</strong> Blood banks generally apply the rule to all tattoos.</p>
 <p><strong>"Old tattoos stop you donating."</strong> Once the deferral period has passed and you meet all other criteria, you can usually donate.</p>
-<p>Our post on tattoo myths busts more common misconceptions.</p>
+<p>Our post on <a href="/blog/tattoo-myths">tattoo myths</a> busts more common misconceptions.</p>
 `},{id:`other-questions-to-consider`,title:`Other questions to consider`,html:`<h2 id="other-questions-to-consider">Other questions to consider<a href="#other-questions-to-consider" class="heading-anchor" aria-label="Link to section: Other questions to consider"><span aria-hidden="true">#</span></a></h2>
 <ul>
 <li><strong>Piercings and acupuncture</strong> may also have deferral periods.</li>
