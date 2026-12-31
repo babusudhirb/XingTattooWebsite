@@ -121,7 +121,7 @@ var e={number:69,slug:`approve-tattoo-sketch-stencil`,title:`How to Approve Your
 <li>Add your own meaning — a date, initials, a symbol.</li>
 <li>Let the artist draw something new and yours.</li>
 </ul>
-<p>Our comparison of custom vs flash tattoos explains why custom designs are worth the extra step.</p>
+<p>Our comparison of <a href="/blog/custom-vs-flash-tattoo">custom vs flash tattoos</a> explains why custom designs are worth the extra step.</p>
 `},{id:`how-do-i-approve-script-and-lettering`,title:`How do I approve script and lettering?`,html:`<h2 id="how-do-i-approve-script-and-lettering">How do I approve script and lettering?<a href="#how-do-i-approve-script-and-lettering" class="heading-anchor" aria-label="Link to section: How do I approve script and lettering?"><span aria-hidden="true">#</span></a></h2>
 <p>Check every letter, every space and every date format. Script is the most common place for mistakes, and the easiest to prevent.</p>
 <ul>

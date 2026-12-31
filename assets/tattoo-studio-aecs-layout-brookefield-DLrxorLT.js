@@ -56,7 +56,7 @@ var e={number:51,slug:`tattoo-studio-aecs-layout-brookefield`,title:`Tattoo Stud
 </tr>
 </tbody>
 </table></div>
-<p>If you're torn between the two, our guide to custom vs flash tattoos goes deeper.</p>
+<p>If you're torn between the two, our guide to <a href="/blog/custom-vs-flash-tattoo">custom vs flash tattoos</a> goes deeper.</p>
 <figure><img src="/images/blog/tattoo-studio-aecs-layout-brookefield-1.webp" alt="Realistic lion sleeve tattoo on forearm by Peace at Xing, AECS Layout, Brookefield" width="800" height="1000" loading="lazy" decoding="async" sizes="(min-width: 1024px) 680px, 100vw"><figcaption>A forearm lion piece, drawn from scratch to wrap the arm.</figcaption></figure>
 `},{id:`who-will-tattoo-me-at-xing`,title:`Who will tattoo me at Xing?`,html:`<h2 id="who-will-tattoo-me-at-xing">Who will tattoo me at Xing?<a href="#who-will-tattoo-me-at-xing" class="heading-anchor" aria-label="Link to section: Who will tattoo me at Xing?"><span aria-hidden="true">#</span></a></h2>
 <p>Peace will — every time. He is the studio's lead artist, with 15+ years of experience and 1800+ tattoos completed for 1200+ clients.</p>
